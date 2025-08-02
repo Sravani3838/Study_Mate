@@ -1,0 +1,11 @@
+streamlit
+PyPDF2
+pytesseract
+pillow
+PyMuPDF
+faiss-cpu
+numpy
+torch
+transformers
+sentence-transformers
+speechrecognition
